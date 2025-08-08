@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jani do Vale Cerimonial</title>
+
+    <!-- Flowbite e Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@1.7.0/dist/flowbite.min.css" rel="stylesheet" />
+
+    <!-- Estilo personalizado -->
+    <style>
+      body {
+        background-color: #fff0f5;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      .titulo {
+        color: #a14c65;
+      }
+
+      .descricao {
+        color: #444;
+      }
+
+      .btn-dourado {
+        background-color: #d4af37;
+        color: white;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+      }
+
+      .btn-dourado:hover {
+        background-color: #a14c65;
+      }
+
+      .btn-contorno {
+        border: 2px solid #a14c65;
+        color: #a14c65;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+      }
+
+      .btn-contorno:hover {
+        background-color: #a14c65;
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Hero Section -->
+    <section class="flex flex-col md:flex-row items-center justify-between px-8 py-16 max-w-7xl mx-auto gap-10">
+      <div class="md:w-1/2">
+        <h1 class="text-5xl font-extrabold titulo mb-6">Eventos Perfeitos,<br />Momentos Eternos</h1>
+        <p class="text-lg descricao mb-8">
+          Transformamos sonhos em eventos inesquecíveis, com organização, carinho e perfeição em cada detalhe.
+        </p>
+        <div class="flex gap-4">
+          <a href="#" class="btn-dourado">Começar</a>
+          <a href="#contato" class="btn-contorno">Falar com a equipe</a>
+        </div>
+      </div>
+      <div class="md:w-1/2">
+        <img src="https://pousadaportomare.com.br/wp-content/uploads/2022/09/casamento-na-praia-1024x675.jpg" alt="Casamento" class="rounded-xl shadow-lg w-full" />
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="px-8 py-16 bg-white">
+      <div class="max-w-6xl mx-auto text-center">
+        <h2 class="text-4xl font-bold titulo mb-10">Nossos Serviços</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-6 border rounded-lg shadow">
+            <h3 class="text-xl font-semibold titulo mb-2">Cerimonial Completo</h3>
+            <p class="descricao">Do planejamento ao grande dia, cuidamos de tudo com carinho e profissionalismo.</p>
+          </div>
+          <div class="p-6 border rounded-lg shadow">
+            <h3 class="text-xl font-semibold titulo mb-2">Assessoria Parcial</h3>
+            <p class="descricao">Auxiliamos nos momentos finais para garantir que tudo saia perfeito.</p>
+          </div>
+          <div class="p-6 border rounded-lg shadow">
+            <h3 class="text-xl font-semibold titulo mb-2">Consultoria Personalizada</h3>
+            <p class="descricao">Planejamento estratégico para noivos que querem organizar com autonomia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="px-8 py-16 bg-[#fff0f5]">
+      <div class="max-w-6xl mx-auto text-center">
+        <h2 class="text-4xl font-bold titulo mb-10">Depoimentos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <blockquote class="p-6 bg-white border-l-4 border-[#d4af37] rounded shadow">
+            <p class="text-gray-600">"Foi tudo perfeito! A Jani cuidou de cada detalhe com tanto amor. Nunca vamos esquecer!"</p>
+            <footer class="mt-4 text-right font-semibold text-[#a14c65]">— Camila & João</footer>
+          </blockquote>
+          <blockquote class="p-6 bg-white border-l-4 border-[#d4af37] rounded shadow">
+            <p class="text-gray-600">"Organização impecável, tudo no horário, e o resultado foi emocionante. Recomendo de olhos fechados."</p>
+            <footer class="mt-4 text-right font-semibold text-[#a14c65]">— Mariana & Paulo</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="px-8 py-16 bg-white">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-4xl font-bold titulo mb-6">Fale Conosco</h2>
+        <p class="mb-8 descricao">Entre em contato e comece a planejar seu evento inesquecível.</p>
+        <form class="grid gap-4">
+          <input type="text" placeholder="Seu nome" class="p-3 border rounded-md" required />
+          <input type="email" placeholder="Seu e-mail" class="p-3 border rounded-md" required />
+          <textarea rows="4" placeholder="Sua mensagem" class="p-3 border rounded-md" required></textarea>
+          <button type="submit" class="btn-dourado w-full">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-[#a14c65] text-white text-center p-4">
+      <p>&copy; 2025 Jani do Vale Cerimonial. Todos os direitos reservados.</p>
+    </footer>
+
+  

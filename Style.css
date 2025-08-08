@@ -1,0 +1,37 @@
+body {
+  background-color: #fff0f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.titulo {
+  color: #a14c65;
+}
+
+.descricao {
+  color: #444;
+}
+
+.btn-dourado {
+  background-color: #d4af37;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-dourado:hover {
+  background-color: #a14c65;
+}
+
+.btn-contorno {
+  border: 2px solid #a14c65;
+  color: #a14c65;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-contorno:hover {
+  background-color: #a14c65;
+  color: white;
+}
